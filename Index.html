@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathWorld - Learn, Play & Master Maths</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🧮 MathWorld</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#classes">Learn</a>
+            <a href="#games">Games</a>
+            <a href="#challenge">Challenges</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="login">Let's Play!</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="tagline">✨ LEARN • PLAY • GROW</p>
+
+            <h1>
+                Discover the <span>Magic</span>
+                of Maths!
+            </h1>
+
+            <p class="description">
+                Maths is not just about numbers.
+                It's about exploring, playing and having fun!
+                Start your exciting maths journey today.
+            </p>
+
+            <a href="#classes" class="start-btn">
+                Start Learning →
+            </a>
+
+            <p class="small-text">
+                ⭐ Fun learning for Classes 1 to 5
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <div class="math-card">
+                <div class="math-symbol">➕</div>
+                <h2>2 + 3 = 5</h2>
+                <div class="numbers">1  2  3  4  5</div>
+                <div class="smile">😊</div>
+                <p>Maths is Fun!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="classes" id="classes">
+        <h2>Choose Your <span>Class</span></h2>
+        <p>Let's begin your learning adventure!</p>
+
+        <div class="class-container">
+            <div class="class-card pink">
+                <h3>Class 1</h3>
+                <p>Numbers & Counting</p>
+                <a href="#">Explore →</a>
+            </div>
+
+            <div class="class-card yellow">
+                <h3>Class 2</h3>
+                <p>Addition & Subtraction</p>
+                <a href="#">Explore →</a>
+            </div>
+
+            <div class="class-card blue">
+                <h3>Class 3</h3>
+                <p>Multiplication & Division</p>
+                <a href="#">Explore →</a>
+            </div>
+
+            <div class="class-card green">
+                <h3>Class 4</h3>
+                <p>Fractions & Geometry</p>
+                <a href="#">Explore →</a>
+            </div>
+
+            <div class="class-card purple">
+                <h3>Class 5</h3>
+                <p>Decimals & Measurements</p>
+                <a href="#">Explore →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="games" id="games">
+        <h2>Ready to <span>Play?</span></h2>
+        <p>Learn maths through exciting games!</p>
+
+        <div class="game-container">
+            <div class="game-card">
+                <h3>🧩 Number Puzzle</h3>
+                <p>Challenge your brain with numbers.</p>
+            </div>
+
+            <div class="game-card">
+                <h3>⏱️ Maths Race</h3>
+                <p>Answer quickly and beat the timer.</p>
+            </div>
+
+            <div class="game-card">
+                <h3>🔢 Tables Challenge</h3>
+                <p>Master your multiplication tables.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="challenge" id="challenge">
+        <h2>🌟 Daily Maths Challenge</h2>
+        <p>Can you solve today's question?</p>
+        <h3 id="question"></h3>
+        <input type="number" id="answer" placeholder="Enter your answer">
+        <button onclick="checkAnswer()">Check Answer</button>
+        <p id="result"></p>
+        <p id="score">Score: 0</p>
+    </section>
+
+    <footer id="about">
+        <h2>🧮 MathWorld</h2>
+        <p>Learn • Play • Master Maths</p>
+        <p>Making Mathematics Fun for Everyone! ❤️</p>
+    </footer>
+</body>
+<script src="game.js"></script>
+</html>
